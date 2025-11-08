@@ -1,0 +1,11 @@
+{
+  "name": "Murmur",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "Sawdust": { "$path": "Packages/Sawdust.lua" },
+      "Murmur": { "$path": "src/" }
+    }
+  }
+}

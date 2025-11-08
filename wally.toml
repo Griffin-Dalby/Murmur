@@ -1,0 +1,8 @@
+[package]
+name = "griff/murmur"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+
+[dependencies]
+Sawdust = "griffin-dalby/sawdust@1.4.4"
